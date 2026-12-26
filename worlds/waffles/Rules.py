@@ -397,7 +397,7 @@ class WaffleBasicRules(WaffleRules):
             f"{Regions.donut_plains_1_region} -> {Locations.donut_plains_1_exit_1}": 
                 True_(),
             f"{Regions.donut_plains_1_region} -> {Locations.donut_plains_1_exit_2}": 
-               (CanAnyYoshiFlyBlueShell & True_(options=[OptionFilter(EnemyShuffle, 0)])) | 
+               (CanAnyYoshiFlyBlueShell & True_(options=[OptionFilter(EnemyShuffle, 1)])) | 
                CanBlueYoshiFly | (CanCarry & (HasGSP | CanCapeFly)),
             f"{Regions.donut_plains_2_region} -> {Locations.donut_plains_2_exit_1}": 
                 True_(),
